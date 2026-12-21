@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# [EDITABLE]: Actualiza la URL del sitemap con tu dominio final
+Sitemap: https://antxon.dev/sitemap-index.xml

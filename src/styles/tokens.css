@@ -1,0 +1,91 @@
+/* ==========================================================================
+   DESIGN TOKENS — Architectural Brutalism / Paper & Charcoal Editorial
+   Inspirado en estética táctil de archivo: papel cálido (#F2F0EA) ↔ carbón mate (#141414)
+   con micro-acentos puntuales (naranja señal #FF7A00 por defecto).
+   ========================================================================== */
+
+:root {
+  /* Superficies duales: Papel de archivo y Carbón mate */
+  --paper: #f2f0ea;
+  --paper-elevated: #e8e5dc;
+  --paper-muted: #dfddd4;
+  --paper-ink: #171717;
+  --paper-ink-secondary: #4a4a46;
+  --paper-ink-muted: #6e6e68;
+  --paper-border: rgba(23, 23, 23, 0.14);
+  --paper-border-strong: rgba(23, 23, 23, 0.28);
+
+  --charcoal: #141414;
+  --charcoal-surface: #1b1b1b;
+  --charcoal-elevated: #232323;
+  --charcoal-ink: #f2f0ea;
+  --charcoal-ink-secondary: #b5b3ac;
+  --charcoal-ink-muted: #7f7d76;
+  --charcoal-border: rgba(255, 255, 255, 0.11);
+  --charcoal-border-strong: rgba(255, 255, 255, 0.22);
+
+  /* Alias semánticos por defecto (modo oscuro de los componentes base) */
+  --bg-primary: var(--charcoal);
+  --bg-surface: var(--charcoal-surface);
+  --bg-elevated: var(--charcoal-elevated);
+  --bg-glass: rgba(20, 20, 20, 0.9);
+  --border-subtle: var(--charcoal-border);
+  --border-strong: var(--charcoal-border-strong);
+  --text-primary: var(--charcoal-ink);
+  --text-secondary: var(--charcoal-ink-secondary);
+  --text-muted: var(--charcoal-ink-muted);
+
+  /* Micro-acento por defecto: Naranja señal editorial */
+  --accent: #ff7a00;
+  --accent-rgb: 255, 122, 0;
+  --accent-soft: rgba(255, 122, 0, 0.12);
+  --accent-border: rgba(255, 122, 0, 0.42);
+
+  /* Dimensiones */
+  --nav-height: 68px;
+  --container-max: 1240px;
+
+  /* Z-index centralizado */
+  --z-canvas: 0;
+  --z-content: 10;
+  --z-grain: 40;
+  --z-nav: 50;
+  --z-progress: 55;
+  --z-drawer: 70;
+  --z-palette: 80;
+  --z-terminal: 85;
+  --z-boot: 95;
+  --z-cursor: 100;
+}
+
+/* Paleta de acento: Naranja señal (default) */
+:root[data-accent='naranja'] {
+  --accent: #ff7a00;
+  --accent-rgb: 255, 122, 0;
+  --accent-soft: rgba(255, 122, 0, 0.12);
+  --accent-border: rgba(255, 122, 0, 0.42);
+}
+
+/* Paleta alternativa: Cian técnico */
+:root[data-accent='cian'] {
+  --accent: #22d3ee;
+  --accent-rgb: 34, 211, 238;
+  --accent-soft: rgba(34, 211, 238, 0.12);
+  --accent-border: rgba(34, 211, 238, 0.4);
+}
+
+/* Paleta alternativa: Verde fósforo */
+:root[data-accent='verde'] {
+  --accent: #10b981;
+  --accent-rgb: 16, 185, 129;
+  --accent-soft: rgba(16, 185, 129, 0.12);
+  --accent-border: rgba(16, 185, 129, 0.4);
+}
+
+/* Paleta alternativa: Ámbar */
+:root[data-accent='ambar'] {
+  --accent: #f59e0b;
+  --accent-rgb: 245, 158, 11;
+  --accent-soft: rgba(245, 158, 11, 0.12);
+  --accent-border: rgba(245, 158, 11, 0.42);
+}

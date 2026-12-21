@@ -1,0 +1,18 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { PortfolioApp } from '@/components/interactive/PortfolioApp';
+---
+
+<BaseLayout>
+  <PortfolioApp client:load />
+  <noscript>
+    <main style="max-width: 720px; margin: 4rem auto; padding: 1.5rem; color: #f4f4f5; font-family: system-ui, sans-serif;">
+      <h1>Antonio Tello Molina (ATM) — Ciberseguridad, Sistemas, IA Local & Ingeniería</h1>
+      <p>
+        Este portfolio utiliza JavaScript para sus interacciones avanzadas (terminal CLI, paleta
+        de comandos y visualizaciones). Puedes contactar directamente en
+        antoniootelloo.tech@gmail.com.
+      </p>
+    </main>
+  </noscript>
+</BaseLayout>
