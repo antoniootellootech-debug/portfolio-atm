@@ -35,11 +35,11 @@
   --text-secondary: var(--charcoal-ink-secondary);
   --text-muted: var(--charcoal-ink-muted);
 
-  /* Micro-acento por defecto: Naranja señal editorial */
-  --accent: #ff7a00;
-  --accent-rgb: 255, 122, 0;
-  --accent-soft: rgba(255, 122, 0, 0.12);
-  --accent-border: rgba(255, 122, 0, 0.42);
+  /* Micro-acento por defecto: Verde fósforo editorial */
+  --accent: #10b981;
+  --accent-rgb: 16, 185, 129;
+  --accent-soft: rgba(16, 185, 129, 0.12);
+  --accent-border: rgba(16, 185, 129, 0.4);
 
   /* Dimensiones */
   --nav-height: 68px;

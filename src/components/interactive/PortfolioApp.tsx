@@ -33,7 +33,7 @@ gsap.registerPlugin(ScrollTrigger);
  * - Bloqueo de scroll cuando Drawer, CommandPalette o Terminal están abiertos.
  */
 export function PortfolioApp() {
-  const [accent, setAccent] = useState<AccentId>('naranja');
+  const [accent, setAccent] = useState<AccentId>('verde');
   const [fxMode, setFxMode] = useState<FxMode>('full');
   const [activeSection, setActiveSection] = useState('inicio');
   const [paletteOpen, setPaletteOpen] = useState(false);
