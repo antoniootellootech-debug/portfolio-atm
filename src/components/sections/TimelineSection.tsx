@@ -106,6 +106,23 @@ export function TimelineSection({ fxFull: _fxFull }: TimelineSectionProps) {
                 })}
               </ul>
             </div>
+
+            {/* Bloque separado de Formación académica (Bachillerato) */}
+            <div className="mt-4 rounded-[8px] border border-white/15 bg-charcoal-surface p-5">
+              <div className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-charcoal-ink-muted">
+                Formación académica
+              </div>
+              <ul className="mt-3 space-y-2.5">
+                {PORTFOLIO.education.map((edu) => (
+                  <li key={edu.title} className="border-l-2 border-white/25 pl-3">
+                    <p className="text-sm font-medium text-charcoal-ink">{edu.title}</p>
+                    <p className="mt-0.5 font-mono text-[10.5px] text-charcoal-ink-muted">
+                      {edu.detail} · {edu.period}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
 
           <div ref={listRef} className="relative lg:col-span-8">

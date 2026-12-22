@@ -591,22 +591,38 @@ export const PORTFOLIO = {
     ],
   },
 
-  // Trayectoria profesional y formación (enfocada a impacto real, técnica y crecimiento progresivo)
+  // Trayectoria profesional (sin Bachillerato — va en el bloque separado de Formación)
   timeline: [
     {
-      period: 'Actualidad · Freelance (~6 meses)',
-      role: 'Consultor de Ciberseguridad, Sistemas y Cumplimiento (ENS)',
-      organization: 'QMA',
+      period: 'Actualidad',
+      role: 'Co-fundador — Marketing Digital, Automatizaciones y Embudos',
+      organization: 'Proyecto empresarial propio',
       description:
-        'Acompaño a organizaciones en la adecuación al Esquema Nacional de Seguridad (ENS): auditorías de controles, revisión de accesos, 2FA, permisos, copias de seguridad y documentación técnica lista para superar inspecciones.',
+        'Dirección técnica y operativa en la creación de embudos de captación, webs orientadas a conversión, automatizaciones de procesos e integraciones a medida para clientes.',
       status: 'ACTIVO',
+    },
+    {
+      period: 'Actualidad · Freelance (~6 meses)',
+      role: 'Colaborador Técnico Freelance & Consultor ENS',
+      organization: 'QMA · Colaboración independiente',
+      description:
+        'Desarrollo de software a medida, webs y automatizaciones como colaborador técnico freelance, junto a auditorías del Esquema Nacional de Seguridad (ENS), revisión de accesos, permisos, backups y documentación técnica.',
+      status: 'ACTIVO',
+    },
+    {
+      period: '1 año',
+      role: 'Informático',
+      organization: 'Infotec Sevilla',
+      description:
+        'Administración y soporte informático, mantenimiento de equipos y redes, resolución de incidencias y gestión operativa del entorno técnico.',
+      status: 'EXPERIENCIA',
     },
     {
       period: '6 meses',
       role: 'Especialista de Soporte Informático y Sistemas',
       organization: 'Aima Formación Sevilla',
       description:
-        'Sostuve la continuidad operativa de la infraestructura informática interna resolviendo incidencias de red, equipos y software, y asegurando entornos listos para la operativa diaria sin interrupciones.',
+        'Sostuve la continuidad operativa de la infraestructura informática interna resolviendo incidencias de red, equipos y software.',
       status: 'EXPERIENCIA',
     },
     {
@@ -625,23 +641,16 @@ export const PORTFOLIO = {
         'Trabajé en contacto directo con maquinaria y operativa industrial real, ganando criterio práctico en resolución de incidencias, hardware y comprensión de procesos de producción.',
       status: 'PRÁCTICAS',
     },
-    {
-      period: 'Especialización técnica',
-      role: 'Administración de Sistemas Informáticos en Red (ASIR)',
-      organization: 'Linux · Windows · Redes · Racks · Virtualización',
-      description:
-        'Dominio práctico del stack completo de infraestructura: Linux y Windows Server, redes TCP/IP, Docker, montaje y cableado de racks, hardening y diagnóstico de extremo a extremo.',
-      status: 'TÉCNICO',
-    },
+  ] satisfies TimelineEntry[],
+
+  // Formación académica base (separada del recorrido laboral)
+  education: [
     {
       period: '2019',
-      role: 'Bachillerato de Ciencias de la Salud',
-      organization: 'Formación Académica',
-      description:
-        'Base científica rigurosa y pensamiento analítico orientado a formular hipótesis, verificar datos y resolver problemas complejos con método.',
-      status: 'FORMACIÓN',
+      title: 'Bachillerato de Ciencias de la Salud',
+      detail: 'Formación académica',
     },
-  ] satisfies TimelineEntry[],
+  ],
 
   // Certificaciones y formación oficial
   certifications: [
