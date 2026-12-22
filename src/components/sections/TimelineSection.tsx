@@ -107,7 +107,7 @@ export function TimelineSection({ fxFull: _fxFull }: TimelineSectionProps) {
               </ul>
             </div>
 
-            {/* Bloque separado de Formación académica (Bachillerato) */}
+            {/* Bloque separado de Formación académica */}
             <div className="mt-4 rounded-[8px] border border-white/15 bg-charcoal-surface p-5">
               <div className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-charcoal-ink-muted">
                 Formación académica

@@ -643,12 +643,12 @@ export const PORTFOLIO = {
     },
   ] satisfies TimelineEntry[],
 
-  // Formación académica base (separada del recorrido laboral)
+  // Formación académica (separada del recorrido laboral)
   education: [
     {
-      period: '2019',
-      title: 'Bachillerato de Ciencias de la Salud',
-      detail: 'Formación académica',
+      period: 'UNED',
+      title: 'Grado en Ingeniería Informática',
+      detail: 'Universidad Nacional de Educación a Distancia',
     },
   ],
 
@@ -656,6 +656,12 @@ export const PORTFOLIO = {
   certifications: [
     {
       name: 'Certificado de Profesionalidad en Ciberseguridad (Nivel 3)',
+      issuer: 'Oficial (España)',
+      status: 'Completado',
+      year: '—',
+    },
+    {
+      name: 'Certificado de Profesionalidad de Docencia de la Formación Profesional',
       issuer: 'Oficial (España)',
       status: 'Completado',
       year: '—',
