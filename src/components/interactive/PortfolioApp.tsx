@@ -127,17 +127,20 @@ export function PortfolioApp() {
     };
   }, [fxFull]);
 
-  // Bloquear scroll de fondo cuando hay overlay abierto
+  // Bloquear scroll de fondo cuando hay overlay abierto (sin bloquear el scroll interno táctil en móvil)
   useEffect(() => {
     const anyOverlay = paletteOpen || terminalOpen || selectedProject !== null;
     if (anyOverlay) {
       lenisRef.current?.stop();
+      document.documentElement.style.overflow = 'hidden';
       document.body.style.overflow = 'hidden';
     } else {
       lenisRef.current?.start();
+      document.documentElement.style.overflow = '';
       document.body.style.overflow = '';
     }
     return () => {
+      document.documentElement.style.overflow = '';
       document.body.style.overflow = '';
     };
   }, [paletteOpen, selectedProject, terminalOpen]);

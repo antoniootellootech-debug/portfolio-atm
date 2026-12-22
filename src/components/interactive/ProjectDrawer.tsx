@@ -129,11 +129,13 @@ export function ProjectDrawer({
           />
 
           <motion.div
+            data-lenis-prevent
             initial={fxFull ? { clipPath: 'inset(0% 0% 0% 100%)', opacity: 0.8 } : { opacity: 0 }}
             animate={fxFull ? { clipPath: 'inset(0% 0% 0% 0%)', opacity: 1 } : { opacity: 1 }}
             exit={fxFull ? { clipPath: 'inset(0% 0% 0% 100%)', opacity: 0.8 } : { opacity: 0 }}
             transition={{ duration: 0.34, ease: [0.22, 1, 0.36, 1] }}
-            className="relative z-10 flex h-full w-full max-w-2xl flex-col overflow-y-auto border-l-4 border-[#111111] bg-[#F2F0EA] text-[#111111] shadow-2xl"
+            style={{ WebkitOverflowScrolling: 'touch' }}
+            className="relative z-10 flex h-[100dvh] max-h-[100dvh] w-full max-w-2xl flex-col overflow-y-auto overscroll-contain touch-pan-y border-l-4 border-[#111111] bg-[#F2F0EA] text-[#111111] shadow-2xl"
           >
             {/* Cabecera del color exacto de la tarjeta */}
             <div
